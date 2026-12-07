@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**105** solved · 99 problems · 0 labs · 5 math · 1 intuition
+**106** solved · 99 problems · 1 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -111,6 +111,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Stochastic Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/802) | medium | 2026-11-01 | [solution](problems/0802-stochastic-gradient-descent-step-for-linear-regression) |
 | [Implement the Conjugate Gradient Method for Solving Linear Systems](https://www.deep-ml.com/problems/63) | hard | 2026-11-01 | [solution](problems/0063-implement-the-conjugate-gradient-method-for-solving-linear-systems) |
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-11-01 | [solution](problems/0201-qr-decomposition) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fill In the Missing Letter](https://www.deep-ml.com/labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd) | medium | 2026-12-07 | [solution](labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd-fill-in-the-missing-letter) |
 
 ## Math
 
