@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**106** solved · 99 problems · 1 labs · 5 math · 1 intuition
+**107** solved · 99 problems · 2 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -116,6 +116,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Design Your Own Attention Mechanism](https://www.deep-ml.com/labs/10) | medium | 2026-12-08 | [solution](labs/0010-design-your-own-attention-mechanism) |
 | [Fill In the Missing Letter](https://www.deep-ml.com/labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd) | medium | 2026-12-07 | [solution](labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd-fill-in-the-missing-letter) |
 
 ## Math
