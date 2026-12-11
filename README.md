@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**109** solved · 99 problems · 2 labs · 5 math · 3 intuition
+**110** solved · 100 problems · 2 labs · 5 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-11-02 | [solution](problems/1108-average-per-group) |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2026-11-01 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-11-01 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
+| [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-11 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-11-02 | [solution](problems/1107-count-rows-per-group) |
 | [Count Words Appearing Exactly Once in Each of Two Lists](https://www.deep-ml.com/problems/1141) | easy | 2026-11-09 | [solution](problems/1141-count-words-appearing-exactly-once-in-each-of-two-lists) |
 | [Delete Duplicate Emails Keeping One](https://www.deep-ml.com/problems/1112) | easy | 2026-11-02 | [solution](problems/1112-delete-duplicate-emails-keeping-one) |
