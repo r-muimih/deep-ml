@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**117** solved · 100 problems · 2 labs · 5 math · 10 intuition
+**118** solved · 100 problems · 2 labs · 5 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -144,6 +144,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-05 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-15 | [solution](intuition/odd-one-out-odd-one-out) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-11 | [solution](intuition/the-billionaire-the-billionaire) |
+| [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-15 | [solution](intuition/two-thermometers-two-thermometers) |
 
 ---
 
