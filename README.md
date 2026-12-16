@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**132** solved · 100 problems · 2 labs · 5 math · 25 intuition
+**133** solved · 100 problems · 2 labs · 5 math · 26 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -154,6 +154,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-15 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-15 | [solution](intuition/shared-interests-shared-interests) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-11 | [solution](intuition/the-billionaire-the-billionaire) |
+| [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-16 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-15 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-16 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-15 | [solution](intuition/two-thermometers-two-thermometers) |
