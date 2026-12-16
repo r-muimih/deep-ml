@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:28:55.432Z",
+  "generated_at": "2026-12-16T05:31:08.394Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -1732,6 +1732,19 @@
       "last_pushed_at": "2026-12-16T05:28:53.871Z",
       "language": "python",
       "lines": 20
+    },
+    "intuition:two-pizza-shops": {
+      "kind": "intuition",
+      "id": "two-pizza-shops",
+      "title": "Two pizza shops",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/two-pizza-shops",
+      "path": "intuition/two-pizza-shops-two-pizza-shops",
+      "first_solved_at": "2026-12-16T05:31:07.392Z",
+      "last_pushed_at": "2026-12-16T05:31:07.392Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
