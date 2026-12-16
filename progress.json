@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:11:08.272Z",
+  "generated_at": "2026-12-16T07:48:44.103Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -1810,6 +1810,19 @@
       "last_pushed_at": "2026-12-16T07:11:03.927Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:roll-a-loaded-die": {
+      "kind": "intuition",
+      "id": "roll-a-loaded-die",
+      "title": "Roll a loaded die",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/roll-a-loaded-die",
+      "path": "intuition/roll-a-loaded-die-roll-a-loaded-die",
+      "first_solved_at": "2026-12-16T07:48:43.271Z",
+      "last_pushed_at": "2026-12-16T07:48:43.271Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
