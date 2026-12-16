@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**135** solved · 100 problems · 2 labs · 5 math · 28 intuition
+**136** solved · 100 problems · 2 labs · 5 math · 29 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -149,6 +149,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-05 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-15 | [solution](intuition/invent-the-score-invent-the-score) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-16 | [solution](intuition/king-minus-man-king-man-woman) |
+| [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-16 | [solution](intuition/leave-room-leave-room) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-15 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-15 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-15 | [solution](intuition/score-every-movie-score-every-movie-at-once) |

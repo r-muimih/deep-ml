@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:31:08.394Z",
+  "generated_at": "2026-12-16T05:33:55.077Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -1745,6 +1745,19 @@
       "last_pushed_at": "2026-12-16T05:31:07.392Z",
       "language": "python",
       "lines": 22
+    },
+    "intuition:leave-room": {
+      "kind": "intuition",
+      "id": "leave-room",
+      "title": "Leave room",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/leave-room",
+      "path": "intuition/leave-room-leave-room",
+      "first_solved_at": "2026-12-16T05:33:54.339Z",
+      "last_pushed_at": "2026-12-16T05:33:54.339Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
