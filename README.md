@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**176** solved · 100 problems · 2 labs · 5 math · 69 intuition
+**177** solved · 100 problems · 2 labs · 5 math · 70 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -169,6 +169,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-16 | [solution](intuition/king-minus-man-king-man-woman) |
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-16 | [solution](intuition/leave-room-leave-room) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-15 | [solution](intuition/match-score-match-score) |
+| [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-12-17 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-17 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-15 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-17 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
