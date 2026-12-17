@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**157** solved · 100 problems · 2 labs · 5 math · 50 intuition
+**158** solved · 100 problems · 2 labs · 5 math · 51 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -175,6 +175,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-15 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-16 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-16 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
+| [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-17 | [solution](intuition/two-clues-two-clues) |
 | [Two pizza shops](https://www.deep-ml.com/intuition/two-pizza-shops) | easy | 2026-12-16 | [solution](intuition/two-pizza-shops-two-pizza-shops) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-15 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-17 | [solution](intuition/until-the-first-six-until-the-first-six) |
