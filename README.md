@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**156** solved · 100 problems · 2 labs · 5 math · 49 intuition
+**157** solved · 100 problems · 2 labs · 5 math · 50 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -171,6 +171,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-11 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-17 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-16 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
+| [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-17 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-15 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-16 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-16 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
