@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**175** solved · 100 problems · 2 labs · 5 math · 68 intuition
+**176** solved · 100 problems · 2 labs · 5 math · 69 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -154,6 +154,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-11 | [solution](intuition/fair-share-fair-share) |
 | [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-17 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-11 | [solution](intuition/grade-calculator-grade-calculator) |
+| [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-17 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-17 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-17 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-17 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
