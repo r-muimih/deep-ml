@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:58:49.291Z",
+  "generated_at": "2026-12-17T06:00:17.393Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2239,6 +2239,19 @@
       "last_pushed_at": "2026-12-17T05:58:48.411Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:pick-the-sick-one": {
+      "kind": "intuition",
+      "id": "pick-the-sick-one",
+      "title": "Pick the sick one",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/pick-the-sick-one",
+      "path": "intuition/pick-the-sick-one-pick-the-sick-one",
+      "first_solved_at": "2026-12-17T06:00:16.396Z",
+      "last_pushed_at": "2026-12-17T06:00:16.396Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
