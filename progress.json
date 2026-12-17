@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:24:19.399Z",
+  "generated_at": "2026-12-17T05:29:00.066Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -1977,6 +1977,19 @@
       "path": "intuition/why-sums-look-like-bells-why-sums-look-like-bells",
       "first_solved_at": "2026-12-17T05:24:18.438Z",
       "last_pushed_at": "2026-12-17T05:24:18.438Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:darts-at-a-square": {
+      "kind": "intuition",
+      "id": "darts-at-a-square",
+      "title": "Darts at a square",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/darts-at-a-square",
+      "path": "intuition/darts-at-a-square-darts-at-a-square",
+      "first_solved_at": "2026-12-17T05:28:59.287Z",
+      "last_pushed_at": "2026-12-17T05:28:59.287Z",
       "language": "python",
       "lines": 12
     }
