@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**164** solved · 100 problems · 2 labs · 5 math · 57 intuition
+**165** solved · 100 problems · 2 labs · 5 math · 58 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -179,6 +179,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-15 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-16 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-16 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
+| [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-17 | [solution](intuition/too-small-to-store-too-small-to-store) |
 | [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-17 | [solution](intuition/two-clues-two-clues) |
 | [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-17 | [solution](intuition/two-for-two-two-for-two) |
 | [Two pizza shops](https://www.deep-ml.com/intuition/two-pizza-shops) | easy | 2026-12-16 | [solution](intuition/two-pizza-shops-two-pizza-shops) |
