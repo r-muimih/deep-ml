@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**149** solved · 100 problems · 2 labs · 5 math · 42 intuition
+**150** solved · 100 problems · 2 labs · 5 math · 43 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -139,6 +139,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-14 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-11 | [solution](intuition/average-speed-average-speed) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-17 | [solution](intuition/both-lights-green-both-lights-green) |
+| [Calls per minute](https://www.deep-ml.com/intuition/calls-per-minute) | easy | 2026-12-17 | [solution](intuition/calls-per-minute-calls-per-minute) |
 | [Collect them all](https://www.deep-ml.com/intuition/collect-them-all) | easy | 2026-12-17 | [solution](intuition/collect-them-all-collect-them-all) |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-16 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-16 | [solution](intuition/temperature-confident-or-cautious) |
