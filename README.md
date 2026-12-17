@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**162** solved · 100 problems · 2 labs · 5 math · 55 intuition
+**163** solved · 100 problems · 2 labs · 5 math · 56 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -163,6 +163,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-16 | [solution](intuition/leave-room-leave-room) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-15 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-15 | [solution](intuition/odd-one-out-odd-one-out) |
+| [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-17 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-16 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-17 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-15 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
