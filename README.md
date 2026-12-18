@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**206** solved · 100 problems · 2 labs · 5 math · 99 intuition
+**207** solved · 100 problems · 2 labs · 5 math · 100 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -157,6 +157,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-15 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-18 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-11 | [solution](intuition/fair-share-fair-share) |
+| [Far looks smaller](https://www.deep-ml.com/intuition/far-looks-smaller) | easy | 2026-12-18 | [solution](intuition/far-looks-smaller-far-looks-smaller) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-18 | [solution](intuition/find-the-edges-find-the-edges) |
 | [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-18 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [Fix the last one’s mistakes](https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes) | easy | 2026-12-18 | [solution](intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes) |
