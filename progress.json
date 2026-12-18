@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:31:49.183Z",
+  "generated_at": "2026-12-18T05:35:02.942Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2421,6 +2421,19 @@
       "last_pushed_at": "2026-12-18T05:31:47.773Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:one-step-size-per-direction": {
+      "kind": "intuition",
+      "id": "one-step-size-per-direction",
+      "title": "One step size per direction",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/one-step-size-per-direction",
+      "path": "intuition/one-step-size-per-direction-one-step-size-per-direction",
+      "first_solved_at": "2026-12-18T05:35:01.333Z",
+      "last_pushed_at": "2026-12-18T05:35:01.333Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
