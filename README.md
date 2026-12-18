@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**192** solved · 100 problems · 2 labs · 5 math · 85 intuition
+**193** solved · 100 problems · 2 labs · 5 math · 86 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -151,6 +151,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Cut the long tail](https://www.deep-ml.com/intuition/cut-the-long-tail) | easy | 2026-12-16 | [solution](intuition/cut-the-long-tail-cut-the-long-tail) |
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-17 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-15 | [solution](intuition/move-together-do-they-move-together) |
+| [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-18 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-15 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-18 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-11 | [solution](intuition/fair-share-fair-share) |

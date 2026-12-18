@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:53:43.470Z",
+  "generated_at": "2026-12-18T05:54:55.738Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2486,6 +2486,19 @@
       "last_pushed_at": "2026-12-18T05:53:42.690Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:every-input-meets-every-error": {
+      "kind": "intuition",
+      "id": "every-input-meets-every-error",
+      "title": "Every input meets every error",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/every-input-meets-every-error",
+      "path": "intuition/every-input-meets-every-error-every-input-meets-every-error",
+      "first_solved_at": "2026-12-18T05:54:54.868Z",
+      "last_pushed_at": "2026-12-18T05:54:54.868Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
