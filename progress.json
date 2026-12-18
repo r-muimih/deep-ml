@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:57:09.238Z",
+  "generated_at": "2026-12-18T05:58:52.455Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2525,6 +2525,19 @@
       "last_pushed_at": "2026-12-18T05:57:07.712Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:keep-the-original": {
+      "kind": "intuition",
+      "id": "keep-the-original",
+      "title": "Keep the original",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/keep-the-original",
+      "path": "intuition/keep-the-original-keep-the-original",
+      "first_solved_at": "2026-12-18T05:58:51.677Z",
+      "last_pushed_at": "2026-12-18T05:58:51.677Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
