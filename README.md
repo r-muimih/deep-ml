@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**198** solved · 100 problems · 2 labs · 5 math · 91 intuition
+**199** solved · 100 problems · 2 labs · 5 math · 92 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -178,6 +178,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-16 | [solution](intuition/leave-room-leave-room) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-15 | [solution](intuition/match-score-match-score) |
 | [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-12-17 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
+| [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-18 | [solution](intuition/never-100-sure-never-be-100-sure) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-17 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-15 | [solution](intuition/odd-one-out-odd-one-out) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-18 | [solution](intuition/one-bad-batch-one-bad-batch) |
