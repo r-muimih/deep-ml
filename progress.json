@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:14:11.150Z",
+  "generated_at": "2026-12-18T06:15:05.117Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2614,6 +2614,19 @@
       "path": "intuition/find-the-edges-find-the-edges",
       "first_solved_at": "2026-12-18T06:14:10.524Z",
       "last_pushed_at": "2026-12-18T06:14:10.524Z",
+      "language": "python",
+      "lines": 16
+    },
+    "intuition:zoom-in": {
+      "kind": "intuition",
+      "id": "zoom-in",
+      "title": "Zoom in",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/zoom-in",
+      "path": "intuition/zoom-in-zoom-in",
+      "first_solved_at": "2026-12-18T06:15:04.156Z",
+      "last_pushed_at": "2026-12-18T06:15:04.156Z",
       "language": "python",
       "lines": 16
     }
