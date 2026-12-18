@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:15:05.117Z",
+  "generated_at": "2026-12-18T06:16:08.181Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2627,6 +2627,19 @@
       "path": "intuition/zoom-in-zoom-in",
       "first_solved_at": "2026-12-18T06:15:04.156Z",
       "last_pushed_at": "2026-12-18T06:15:04.156Z",
+      "language": "python",
+      "lines": 16
+    },
+    "intuition:fix-the-colors": {
+      "kind": "intuition",
+      "id": "fix-the-colors",
+      "title": "Fix the colors",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/fix-the-colors",
+      "path": "intuition/fix-the-colors-fix-the-colors",
+      "first_solved_at": "2026-12-18T06:16:07.540Z",
+      "last_pushed_at": "2026-12-18T06:16:07.540Z",
       "language": "python",
       "lines": 16
     }
