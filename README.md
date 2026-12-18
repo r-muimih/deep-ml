@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**210** solved · 100 problems · 2 labs · 5 math · 103 intuition
+**211** solved · 100 problems · 2 labs · 5 math · 104 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -185,6 +185,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-16 | [solution](intuition/king-minus-man-king-man-woman) |
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-16 | [solution](intuition/leave-room-leave-room) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-15 | [solution](intuition/match-score-match-score) |
+| [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-18 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-12-17 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
 | [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-18 | [solution](intuition/never-100-sure-never-be-100-sure) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-17 | [solution](intuition/never-say-never-never-say-never) |
