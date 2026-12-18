@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**205** solved · 100 problems · 2 labs · 5 math · 98 intuition
+**206** solved · 100 problems · 2 labs · 5 math · 99 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -187,6 +187,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-15 | [solution](intuition/odd-one-out-odd-one-out) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-18 | [solution](intuition/one-bad-batch-one-bad-batch) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-18 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
+| [Output size](https://www.deep-ml.com/intuition/output-size) | easy | 2026-12-18 | [solution](intuition/output-size-output-size) |
 | [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-17 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-17 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Protect what matters](https://www.deep-ml.com/intuition/protect-what-matters) | easy | 2026-12-18 | [solution](intuition/protect-what-matters-protect-what-matters) |

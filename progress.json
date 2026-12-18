@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:17:09.295Z",
+  "generated_at": "2026-12-18T06:18:27.497Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2655,6 +2655,19 @@
       "last_pushed_at": "2026-12-18T06:17:08.692Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:output-size": {
+      "kind": "intuition",
+      "id": "output-size",
+      "title": "Output size",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/output-size",
+      "path": "intuition/output-size-output-size",
+      "first_solved_at": "2026-12-18T06:18:26.742Z",
+      "last_pushed_at": "2026-12-18T06:18:26.742Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
