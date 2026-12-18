@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:42:44.427Z",
+  "generated_at": "2026-12-18T05:52:10.551Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2460,6 +2460,19 @@
       "last_pushed_at": "2026-12-18T05:42:43.352Z",
       "language": "python",
       "lines": 13
+    },
+    "intuition:protect-what-matters": {
+      "kind": "intuition",
+      "id": "protect-what-matters",
+      "title": "Protect what matters",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/protect-what-matters",
+      "path": "intuition/protect-what-matters-protect-what-matters",
+      "first_solved_at": "2026-12-18T05:52:09.493Z",
+      "last_pushed_at": "2026-12-18T05:52:09.493Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
