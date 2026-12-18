@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**199** solved · 100 problems · 2 labs · 5 math · 92 intuition
+**200** solved · 100 problems · 2 labs · 5 math · 93 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -189,6 +189,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random no-shows](https://www.deep-ml.com/intuition/random-no-shows) | easy | 2026-12-18 | [solution](intuition/random-no-shows-random-no-shows) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-16 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-17 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
+| [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-18 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
 | [Same step, smaller batches](https://www.deep-ml.com/intuition/same-step-smaller-batches) | easy | 2026-12-18 | [solution](intuition/same-step-smaller-batches-same-step-smaller-batches) |
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-17 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-15 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
