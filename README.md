@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**185** solved · 100 problems · 2 labs · 5 math · 78 intuition
+**186** solved · 100 problems · 2 labs · 5 math · 79 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -185,6 +185,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-16 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-15 | [solution](intuition/shared-interests-shared-interests) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-18 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
+| [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-18 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-17 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-16 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-11 | [solution](intuition/the-billionaire-the-billionaire) |

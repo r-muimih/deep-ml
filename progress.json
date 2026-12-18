@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:28:47.638Z",
+  "generated_at": "2026-12-18T05:30:37.137Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2395,6 +2395,19 @@
       "last_pushed_at": "2026-12-18T05:28:46.636Z",
       "language": "python",
       "lines": 14
+    },
+    "intuition:smooth-the-noise": {
+      "kind": "intuition",
+      "id": "smooth-the-noise",
+      "title": "Smooth the noise",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/smooth-the-noise",
+      "path": "intuition/smooth-the-noise-smooth-the-noise",
+      "first_solved_at": "2026-12-18T05:30:36.043Z",
+      "last_pushed_at": "2026-12-18T05:30:36.043Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
