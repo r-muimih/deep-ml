@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:30:37.137Z",
+  "generated_at": "2026-12-18T05:31:49.183Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2408,6 +2408,19 @@
       "last_pushed_at": "2026-12-18T05:30:36.043Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:ball-keeps-rolling": {
+      "kind": "intuition",
+      "id": "ball-keeps-rolling",
+      "title": "The ball keeps rolling",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/ball-keeps-rolling",
+      "path": "intuition/ball-keeps-rolling-the-ball-keeps-rolling",
+      "first_solved_at": "2026-12-18T05:31:47.773Z",
+      "last_pushed_at": "2026-12-18T05:31:47.773Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
