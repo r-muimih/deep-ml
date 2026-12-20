@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:25:26.685Z",
+  "generated_at": "2026-12-20T08:31:44.097Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2915,6 +2915,19 @@
       "last_pushed_at": "2026-12-20T08:25:24.798Z",
       "language": "python",
       "lines": 17
+    },
+    "intuition:ask-the-wrong-crowd": {
+      "kind": "intuition",
+      "id": "ask-the-wrong-crowd",
+      "title": "Ask the wrong crowd",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/ask-the-wrong-crowd",
+      "path": "intuition/ask-the-wrong-crowd-ask-the-wrong-crowd",
+      "first_solved_at": "2026-12-20T08:31:43.191Z",
+      "last_pushed_at": "2026-12-20T08:31:43.191Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
