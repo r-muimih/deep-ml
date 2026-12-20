@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**227** solved · 100 problems · 2 labs · 5 math · 120 intuition
+**228** solved · 100 problems · 2 labs · 5 math · 121 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -173,6 +173,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fix the last one’s mistakes](https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes) | easy | 2026-12-18 | [solution](intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes) |
 | [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-17 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-11 | [solution](intuition/grade-calculator-grade-calculator) |
+| [Grade on a curve](https://www.deep-ml.com/intuition/grade-on-a-curve) | easy | 2026-12-20 | [solution](intuition/grade-on-a-curve-grade-on-a-curve) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-17 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-17 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [How far can it see?](https://www.deep-ml.com/intuition/how-far-can-it-see) | easy | 2026-12-18 | [solution](intuition/how-far-can-it-see-how-far-can-it-see) |

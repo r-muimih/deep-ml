@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:33:13.888Z",
+  "generated_at": "2026-12-20T08:34:42.572Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2941,6 +2941,19 @@
       "last_pushed_at": "2026-12-20T08:33:12.608Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:grade-on-a-curve": {
+      "kind": "intuition",
+      "id": "grade-on-a-curve",
+      "title": "Grade on a curve",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/grade-on-a-curve",
+      "path": "intuition/grade-on-a-curve-grade-on-a-curve",
+      "first_solved_at": "2026-12-20T08:34:41.561Z",
+      "last_pushed_at": "2026-12-20T08:34:41.561Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
