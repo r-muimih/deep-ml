@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**221** solved · 100 problems · 2 labs · 5 math · 114 intuition
+**222** solved · 100 problems · 2 labs · 5 math · 115 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -210,6 +210,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-17 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-15 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-16 | [solution](intuition/scores-into-chances-scores-into-chances) |
+| [Send it to the right expert](https://www.deep-ml.com/intuition/send-it-to-the-right-expert) | easy | 2026-12-20 | [solution](intuition/send-it-to-the-right-expert-send-it-to-the-right-expert) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-15 | [solution](intuition/shared-interests-shared-interests) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-18 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-18 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
