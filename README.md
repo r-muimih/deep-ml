@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**215** solved · 100 problems · 2 labs · 5 math · 108 intuition
+**216** solved · 100 problems · 2 labs · 5 math · 109 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -152,6 +152,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-17 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [Did it see the ear?](https://www.deep-ml.com/intuition/did-it-see-the-ear) | easy | 2026-12-18 | [solution](intuition/did-it-see-the-ear-did-it-see-the-ear) |
 | [Did the box hit?](https://www.deep-ml.com/intuition/did-the-box-hit) | easy | 2026-12-18 | [solution](intuition/did-the-box-hit-did-the-box-hit) |
+| [Distance, not place](https://www.deep-ml.com/intuition/distance-not-place) | easy | 2026-12-20 | [solution](intuition/distance-not-place-distance-not-place) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-15 | [solution](intuition/move-together-do-they-move-together) |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-18 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
 | [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2026-12-20 | [solution](intuition/dont-peek-don-t-peek) |
