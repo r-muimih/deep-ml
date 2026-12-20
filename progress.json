@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:01:41.710Z",
+  "generated_at": "2026-12-20T08:02:41.456Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2850,6 +2850,19 @@
       "last_pushed_at": "2026-12-20T08:01:40.476Z",
       "language": "python",
       "lines": 19
+    },
+    "intuition:big-team-small-bill": {
+      "kind": "intuition",
+      "id": "big-team-small-bill",
+      "title": "Big team, small bill",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/big-team-small-bill",
+      "path": "intuition/big-team-small-bill-big-team-small-bill",
+      "first_solved_at": "2026-12-20T08:02:40.293Z",
+      "last_pushed_at": "2026-12-20T08:02:40.293Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
