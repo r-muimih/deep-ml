@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**224** solved · 100 problems · 2 labs · 5 math · 117 intuition
+**225** solved · 100 problems · 2 labs · 5 math · 118 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -233,6 +233,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-18 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-16 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-17 | [solution](intuition/too-small-to-store-too-small-to-store) |
+| [Try the unknown](https://www.deep-ml.com/intuition/try-the-unknown) | easy | 2026-12-20 | [solution](intuition/try-the-unknown-try-the-unknown) |
 | [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-17 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
 | [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-17 | [solution](intuition/two-clues-two-clues) |
 | [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-17 | [solution](intuition/two-for-two-two-for-two) |
