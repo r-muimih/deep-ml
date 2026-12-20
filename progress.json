@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:34:42.572Z",
+  "generated_at": "2026-12-20T08:36:47.183Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2954,6 +2954,19 @@
       "last_pushed_at": "2026-12-20T08:34:41.561Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:listen-to-your-friends": {
+      "kind": "intuition",
+      "id": "listen-to-your-friends",
+      "title": "Listen to your friends",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/listen-to-your-friends",
+      "path": "intuition/listen-to-your-friends-listen-to-your-friends",
+      "first_solved_at": "2026-12-20T08:36:45.783Z",
+      "last_pushed_at": "2026-12-20T08:36:45.783Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
