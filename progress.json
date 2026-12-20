@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:48:44.647Z",
+  "generated_at": "2026-12-20T08:54:08.287Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -3019,6 +3019,19 @@
       "last_pushed_at": "2026-12-20T08:48:43.236Z",
       "language": "python",
       "lines": 14
+    },
+    "intuition:dont-redo-the-work": {
+      "kind": "intuition",
+      "id": "dont-redo-the-work",
+      "title": "Don’t redo the work",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/dont-redo-the-work",
+      "path": "intuition/dont-redo-the-work-don-t-redo-the-work",
+      "first_solved_at": "2026-12-20T08:54:06.976Z",
+      "last_pushed_at": "2026-12-20T08:54:06.976Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
