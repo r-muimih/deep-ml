@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**229** solved · 100 problems · 2 labs · 5 math · 122 intuition
+**230** solved · 100 problems · 2 labs · 5 math · 123 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -164,6 +164,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-18 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-15 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-18 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
+| [Fade to static](https://www.deep-ml.com/intuition/fade-to-static) | easy | 2026-12-20 | [solution](intuition/fade-to-static-fade-to-static) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-11 | [solution](intuition/fair-share-fair-share) |
 | [Far looks smaller](https://www.deep-ml.com/intuition/far-looks-smaller) | easy | 2026-12-18 | [solution](intuition/far-looks-smaller-far-looks-smaller) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-18 | [solution](intuition/find-the-edges-find-the-edges) |
