@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:40:30.502Z",
+  "generated_at": "2026-12-20T08:42:31.738Z",
   "items": {
     "problem:92": {
       "kind": "problem",
@@ -2993,6 +2993,19 @@
       "last_pushed_at": "2026-12-20T08:40:29.642Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:one-outlier-ruins-it": {
+      "kind": "intuition",
+      "id": "one-outlier-ruins-it",
+      "title": "One outlier ruins it",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/one-outlier-ruins-it",
+      "path": "intuition/one-outlier-ruins-it-one-outlier-ruins-it",
+      "first_solved_at": "2026-12-20T08:42:30.883Z",
+      "last_pushed_at": "2026-12-20T08:42:30.883Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
